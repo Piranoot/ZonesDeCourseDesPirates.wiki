@@ -11,15 +11,6 @@ Navire Pirate
   * Nom du navire
   * Date de transformation en navire pirate
 
-Capitaine
-----------
-  * Date de prise de commandement
-  * Date de fin de commandement
-
-Équipage
-----------
-  * Date d'entrée
-
 Ville
 ----------
   * Nationalité
@@ -37,12 +28,22 @@ Région géographique
 
 # Relations entre objets
 
-  * Personnes est membre de Capitaine
-  * Personnes est membre de Équipage
-  * Équipage sert sur Navire Pirate
-  * Capitaine commande Navire Pirate
-  * Personnes pille Ville
-  * Personnes pille Route Maritime
-  * Ville se trouve dans Région Géographique
-  * Route Maritime se trouve dans Région Géographique
-  * Route Maritime relie Région Géographique à Région Géographique
+* Personnes a pour rôle Capitaine par rapport à Navire Pirate
+  * Date de prise de commandement
+  * Date de fin de commandement
+
+
+* Personnes a pour rôle Membre d'équipage par rapport à Navire Pirate
+  * Date d'entrée dans la piraterie
+  
+* Personnes pille Ville
+
+* Personnes pille Route Maritime
+
+* Ville se trouve dans Région Géographique
+
+
+* Route Maritime se trouve dans Région Géographique
+
+
+* Route Maritime relie Région Géographique à Région Géographique
