@@ -14,6 +14,7 @@ Navire Pirate
 Capitaine
 ----------
   * Date de prise de commandement
+  * Date de fin de commandement
 
 Équipage
 ----------
@@ -37,7 +38,7 @@ Région géographique
 # Relations entre objets
 
   * Personnes est membre de Capitaine
-  * Personnes est membre de Membre de Équipage
+  * Personnes est membre de Équipage
   * Équipage sert sur Navire Pirate
   * Capitaine commande Navire Pirate
   * Personnes pille Ville
