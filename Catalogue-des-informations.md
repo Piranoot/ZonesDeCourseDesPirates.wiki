@@ -38,9 +38,9 @@ Région géographique
 * Personnes a pour rôle Membre d'équipage par rapport à Navire Pirate
   * Date d'entrée dans la piraterie
   
-* Personnes pille Ville
+* Navire Pirate pille Ville
 
-* Personnes pille Route Maritime
+* Navire Pirate pille Route Maritime
 
 * Ville se trouve dans Région Géographique
 
