@@ -22,6 +22,10 @@ Membre d'équipage
   * Date de début de service
   * Date de fin de service
 
+Équipage
+----------
+  * Date de dissolution
+
 Zone de course
 ----------
   * Mer
@@ -38,9 +42,11 @@ Zone de course
 
 * capitaine commande navire pirate
 
-* membre d'équipage opère navire pirate
+* membre d'équipage compose équipage
 
 * membre d'équipage devient capitaine
+
+* équipage opère navire pirate
 
 * navire pirate pille zone de course
 
