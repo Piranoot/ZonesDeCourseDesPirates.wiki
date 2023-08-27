@@ -4,6 +4,7 @@ Personnes
 ----------
   * Noms
   * date de naissance
+  * date d'entrée dans la piraterie
   * date de décès
   * Nationalité
  
@@ -14,19 +15,18 @@ Navire Pirate
 
 Capitaine
 ----------
-  * date
+  * date de promotion
 
 Membre d'équipage
 ----------
-  * date d'entrée dans la piraterie
+  * Date de service
 
 Zone de course
 ----------
+  * Mer
   * Type de commerce
 
-Région Géographique
-----------
-  * Mer
+
   
 
 # Relations entre objets
@@ -35,11 +35,12 @@ Région Géographique
 
 * personne a pour rôle Membre d'équipage
 
-* capitaine a navire pirate
+* capitaine commande navire pirate
 
-* membre d'équipage a navire pirate
+* membre d'équipage opère navire pirate
 
-* navire pirate a zone de course
+* membre d'équipage devient capitaine
 
-* zone de course a région géographique
+* navire pirate pille zone de course
+
 
