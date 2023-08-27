@@ -12,7 +12,7 @@ Navire Pirate
 ----------
   * nom du navire
   * date de transformation en navire pirate
-
+  * date de fin de service
 Capitaine
 ----------
   * date de promotion
