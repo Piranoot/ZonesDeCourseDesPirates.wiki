@@ -2,7 +2,6 @@
 
 Personnes
 ----------
-
   * Noms
   * date de naissance
   * date de décès
@@ -10,42 +9,37 @@ Personnes
  
 Navire Pirate
 ----------
-  * Nom du navire
-  * Date de transformation en navire pirate
+  * nom du navire
+  * date de transformation en navire pirate
 
-Ville
+Capitaine
 ----------
-  * Nationalité
-  * Date de fondation
+  * date
 
-Route Maritime
+Membre d'équipage
 ----------
-  * Nationalité
-  * Type de bien transporté fréquemment
+  * date d'entrée dans la piraterie
 
-Région géographique
+Zone de course
 ----------
-  * Continent ou mer
+  * Type de commerce
+
+Région Géographique
+----------
+  * Mer
   
 
 # Relations entre objets
 
-* Personnes a pour rôle Capitaine par rapport à Navire Pirate
-  * Date de prise de commandement
-  * Date de fin de commandement
+* personne a pour rôle capitaine
 
+* personne a pour rôle Membre d'équipage
 
-* Personnes a pour rôle Membre d'équipage par rapport à Navire Pirate
-  * Date d'entrée dans la piraterie
-  
-* Navire Pirate pille Ville
+* capitaine a navire pirate
 
-* Navire Pirate pille Route Maritime
+* membre d'équipage a navire pirate
 
-* Ville se trouve dans Région Géographique
+* navire pirate a zone de course
 
+* zone de course a région géographique
 
-* Route Maritime se trouve dans Région Géographique
-
-
-* Route Maritime relie Région Géographique à Région Géographique
