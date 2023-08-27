@@ -19,7 +19,8 @@ Capitaine
 
 Membre d'équipage
 ----------
-  * Date de service
+  * Date de début de service
+  * Date de fin de service
 
 Zone de course
 ----------
