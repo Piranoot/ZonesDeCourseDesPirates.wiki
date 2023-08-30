@@ -1,36 +1,45 @@
 # Objets avec propriétés
 
-Personnes
+Person
 ----------
-  * Noms
+  * noms
   * date de naissance
   * date d'entrée dans la piraterie
   * date de décès
-  * Nationalité
- 
+
+Alias
+----------
+  * autres noms
+
 Navire Pirate
 ----------
   * nom du navire
-  * date de transformation en navire pirate
   * date de fin de service
+
 Capitaine
 ----------
   * date de promotion
+  * définition
 
 Membre d'équipage
 ----------
   * Date de début de service
   * Date de fin de service
+  * définition
 
 Équipage
 ----------
   * Date de dissolution
+  * définition
 
 Zone de course
 ----------
   * Mer
   * Type de commerce
 
+Nation
+----------
+  * définition
 
   
 
@@ -40,14 +49,18 @@ Zone de course
 
 * personne a pour rôle Membre d'équipage
 
+* personne possède Alias
+
+* personne est originaire de Nation
+
 * capitaine commande navire pirate
 
 * membre d'équipage compose équipage
 
-* membre d'équipage devient capitaine
-
 * équipage opère navire pirate
 
 * navire pirate pille zone de course
+
+* nation contrôle zone de course
 
 
