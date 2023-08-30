@@ -1,4 +1,6 @@
-![Modèle conceptuel Piranoot](https://github.com/Piranoot/ZonesDeCourseDesPirates/assets/115357785/c4c291e5-410e-48c7-be20-96670114c8f5)
+
+![Modèle conceptuel Piranoot](https://github.com/Piranoot/ZonesDeCourseDesPirates/assets/115357785/ec9606da-2024-4450-8c0f-5b4ba9594f0d)
+
 
 # Les différentes tables composant la base de donnée
 
