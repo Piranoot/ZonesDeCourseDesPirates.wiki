@@ -1,7 +1,7 @@
 # Wiki du projet de base de donnée sur les zones de courses des pirates
 
 ## Le projet
-La base de donnée se trouve [ici](https://github.com/Piranoot/ZonesDeCourseDesPirates) et est aussi accessible dans la partie code
+La base de donnée se trouve [ici](https://github.com/Piranoot/ZonesDeCourseDesPirates) et est aussi accessible dans la partie code.
 Sous ce même onglet vous trouverez aussi un fichier contenant le modèle conceptuel du projet réalisé avec draw.io et un fichier .csv contenant un exemple de requête.
 
 ## Wiki
